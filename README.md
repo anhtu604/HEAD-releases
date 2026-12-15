@@ -23,7 +23,7 @@ Dữ liệu của ứng dụng ở `%LOCALAPPDATA%\HEAD`, không bị đụng t�
 Cài một phiên bản cụ thể:
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1))) -Version 2.0.0
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1))) -Version 2.0.1
 ```
 
 Không tạo lối tắt ngoài màn hình nền:
