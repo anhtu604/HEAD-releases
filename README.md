@@ -4,7 +4,7 @@ Kho này chỉ chứa **bản phát hành** của HEAD (HIV Epidemic Analytics D
 
 ## Cài trên Windows 10/11 (x64)
 
-Mở **PowerShell** (không cần quyền quản trị) và dán:
+Mở **PowerShell** thường, không chọn "Run as administrator" (cài cho tài khoản đang dùng), rồi dán:
 
 ```powershell
 irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1 | iex
