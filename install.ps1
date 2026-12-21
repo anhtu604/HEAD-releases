@@ -12,14 +12,14 @@
   irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1 | iex
 
 .EXAMPLE
-  & ([scriptblock]::Create((irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1))) -Version 2.0.1
+  & ([scriptblock]::Create((irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1))) -Version 2.0.3
 
 .EXAMPLE
   & ([scriptblock]::Create((irm https://raw.githubusercontent.com/anhtu604/HEAD-releases/main/install.ps1))) -Uninstall
 #>
 [CmdletBinding()]
 param(
-    # Phiên bản cần cài, ví dụ 2.0.1. Bỏ trống: bản mới nhất.
+    # Phiên bản cần cài, ví dụ 2.0.3. Bỏ trống: bản mới nhất.
     [string]$Version,
     # Gỡ HEAD.exe và lối tắt. Giữ nguyên dữ liệu.
     [switch]$Uninstall,
